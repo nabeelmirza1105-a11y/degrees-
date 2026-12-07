@@ -28,7 +28,7 @@ degrees/
 
 ## Installation
 ```powershell
-git clone https://github.com/nabeelmirza1105-a11y/degrees.git
+git clone https://github.com/nabeelmirza1105-a11y/degrees-.git
 cd degrees
 python -m venv .venv
 .venv\Scripts\Activate.ps1
